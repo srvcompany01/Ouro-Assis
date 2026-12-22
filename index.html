@@ -107,6 +107,7 @@ section{padding:80px 0}
 header{position:sticky;top:0;z-index:40;background:#061a3df2;backdrop-filter:blur(8px);border-bottom:1px solid #ffffff14}
 header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
 .logo{display:flex;align-items:center;gap:10px;color:var(--white);text-decoration:none}
+.logo-img{height:48px;width:auto;display:block}
 .logo-mark{width:38px;height:38px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;font-family:var(--display);font-size:22px;color:var(--gold-bright);line-height:1}
 .logo-name{font-family:var(--display);font-size:19px;letter-spacing:.14em;line-height:1}
 .logo-name small{display:block;font-family:var(--sans);font-size:9px;letter-spacing:.34em;color:var(--gold);margin-top:4px}
@@ -228,8 +229,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #ffffff14;padding-top:20px;f
 <header>
   <div class="wrap">
     <a class="logo" href="#topo" aria-label="Ouro Assis">
-      <span class="logo-mark">o.</span>
-      <span class="logo-name">OURO<small>ASSIS</small></span>
+      <img class="logo-img" src="/logo.png" alt="Ouro Assis" width="68" height="44">
     </a>
     <a class="btn btn-wa" data-wa="topo" href="#"><svg class="ico"><use href="#wa"/></svg><span>Falar no WhatsApp</span></a>
   </div>
@@ -352,7 +352,7 @@ footer .legal{grid-column:1/-1;border-top:1px solid #ffffff14;padding-top:20px;f
 <footer>
   <div class="wrap">
     <div>
-      <a class="logo" href="#topo"><span class="logo-mark">o.</span><span class="logo-name">OURO<small>ASSIS</small></span></a>
+      <a class="logo" href="#topo"><img class="logo-img" src="/logo.png" alt="Ouro Assis" width="68" height="44"></a>
       <p style="margin-top:14px">Avaliação transparente para você decidir com tranquilidade.</p>
     </div>
     <div>
